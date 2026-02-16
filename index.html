@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroBand X - Smart Productivity Wearable</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: #020617;
+    position: sticky;
+    top: 0;
+}
+
+nav h1 {
+    color: #22d3ee;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #22d3ee;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin-bottom: 25px;
+    color: #cbd5e1;
+}
+
+.hero-text button {
+    padding: 12px 25px;
+    background: #22d3ee;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background: #06b6d4;
+}
+
+.hero img {
+    width: 750px;
+    border-radius: 150px;
+}
+
+/* FEATURES */
+.features {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.feature-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-8px);
+}
+
+.feature img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 80px 10%;
+    background: #020617;
+    text-align: center;
+}
+
+.testimonials h2 {
+    margin-bottom: 40px;
+}
+
+.testimonial-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.testimonial {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+}
+
+.testimonial p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* CTA */
+.cta {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.cta button {
+    padding: 15px 40px;
+    background: #22d3ee;
+    border: none;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background: #06b6d4;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img {
+        margin-top: 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>NeuroBand X</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Reviews</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Unlock Your Brain’s Full Potential</h2>
+        <p>
+            NeuroBand X is a next-generation smart wearable designed to enhance
+            focus, monitor brain activity, and optimize productivity in real time.
+        </p>
+        <button>Pre-Order Now</button>
+    </div>
+
+    <img src="https://aiuse.blog/wp-content/uploads/2025/12/AI-Wearables-Devices-Hero-1.webp" alt="Smart Wearable">
+</section>
+
+<section class="features">
+    <h2>Powerful Features</h2>
+
+    <div class="feature-grid">
+        <div class="feature">
+            <img src="https://cdn-icons-png.flaticon.com/512/2913/2913465.png" alt="">
+            <h3>Real-Time Focus Tracking</h3>
+            <p>Monitor your concentration levels instantly using AI-powered sensors.</p>
+        </div>
+
+        <div class="feature">
+            <img src="https://cdn-icons-png.flaticon.com/512/2920/2920349.png" alt="">
+            <h3>Sleep Optimization</h3>
+            <p>Analyze sleep patterns and receive smart recommendations.</p>
+        </div>
+
+        <div class="feature">
+            <img src="https://cdn-icons-png.flaticon.com/512/3524/3524659.png" alt="">
+            <h3>Seamless App Integration</h3>
+            <p>Sync with productivity apps to enhance workflow efficiency.</p>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>What Our Users Say</h2>
+
+    <div class="testimonial-grid">
+        <div class="testimonial">
+            <p>"NeuroBand X completely changed how I manage my workday."</p>
+            <strong>- Alex R.</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"My focus improved dramatically within just one week."</p>
+            <strong>- Maria L.</strong>
+        </div>
+
+        <div class="testimonial">
+            <p>"The sleep tracking feature is incredibly accurate!"</p>
+            <strong>- Daniel K.</strong>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready to Boost Your Productivity?</h2>
+    <br>
+    <button>Get Started Today</button>
+</section>
+
+<footer>
+    © 2026 NeuroBand X. All rights reserved.
+</footer>
+
+</body>
+</html>
